@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+@font-face {
+  font-family: 'Inter Variable'; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono'; font-style: normal; font-display: swap; font-weight: 400;
+  src: url('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2') format('woff2');
+}
+@theme {
+  --color-canvas: #0d1117;
+  --color-surface: #161b22;
+  --color-border: #30363d;
+  --color-ink: #e6edf3;
+  --color-muted: #9ba7b4;
+  --color-accent: #38d9ff;
+  --color-accent-strong: #0ea5e9;
+  --font-sans: 'Inter Variable', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+  body { @apply m-0 bg-canvas font-sans text-ink antialiased; }
+  button,a { -webkit-tap-highlight-color: transparent; }
+  button { cursor: pointer; }
+  a,button { @apply transition-colors duration-200; }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 5px; }
+  ::selection { background: #38d9ff40; color: #e6edf3; }
+}
+@layer components {
+  .shell { @apply mx-auto w-full max-w-6xl px-5 sm:px-8 lg:px-10; }
+  .section { @apply py-16 sm:py-24; }
+  .eyebrow { @apply mb-4 flex items-center gap-3 font-mono text-[10px] tracking-widest text-muted sm:text-xs; }
+  .section-title { @apply text-3xl leading-tight font-semibold tracking-tight sm:text-4xl; }
+  .primary-button { @apply inline-flex items-center justify-center gap-3 rounded-md border border-accent bg-accent px-5 py-3 text-sm font-medium text-canvas hover:bg-[#7ae8ff]; box-shadow: 0 0 22px #38d9ff20; }
+  .secondary-button { @apply inline-flex items-center justify-center gap-3 rounded-md border border-border bg-surface px-5 py-3 text-sm font-medium text-ink hover:border-accent/50 hover:text-accent; }
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
