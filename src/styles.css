@@ -162,3 +162,31 @@ footer::before { background:linear-gradient(135deg,#3985c2 0 48%,#c8e9ff 49% 52%
 .mindset-art strong{position:absolute;bottom:22px;left:0;right:0;text-align:center;font:12px 'JetBrains Mono',monospace;color:#dcecff}.mindset-art strong span{color:#fa8d75;margin:0 7px}
 @media(max-width:600px){.mock-dashboard-wrap{width:94%;height:245px}.mock-dashboard-wrap .mock-dashboard{height:220px}.mock-float{width:110px;height:100px;right:-2%;bottom:-4px;padding:10px}.mock-float strong{font-size:16px}.mock-float span{font-size:6px}.stack-illustration{height:180px}}
 
+/* Ajustes de legibilidad y capas. */
+html,body { overflow-x:clip; }
+.art-window { z-index:2; }
+.art-note { z-index:3; right:3%; bottom:26px; }
+.art-window-body { min-height:310px; }
+.art-code { font-size:clamp(10px,1.05vw,13px); }
+.art-gutter { font-size:11px; }
+.art-window-bar { font-size:11px; }
+.hero-bottom { color:#c0cad9; font-size:11px; }
+.project-visual-top,.project-visual-bottom { font-size:11px; color:#e4eef8; text-shadow:0 1px 4px #081528; }
+.mock-caption { font-size:10px; color:#41536c; }
+.mock-stats small { font-size:8px; color:#485970; }
+.mock-float span { font-size:9px; }
+.stack-browser section>span { font-size:8px; color:#344e70; }
+.stack-flow { font-size:10px; transform:rotate(-7deg) scale(.88); }
+footer { background:linear-gradient(130deg,#172846,#21375d 58%,#2d3d68)!important; color:#f4f7ff!important; }
+footer .eyebrow,footer .text-muted { color:#c5d1e3!important; }
+footer .text-accent { color:#ffad99!important; }
+footer a { color:#eef5ff; }
+footer a:hover { color:#ffad99!important; }
+footer .border-border { border-color:#7890b555!important; }
+footer::before { background:linear-gradient(135deg,#47628b 0 48%,#ffad99 49% 52%,transparent 53%); }
+footer .eyebrow { font-size:11px; }
+footer h2 { max-width:660px; }
+footer .shell>div:last-child { font-size:11px; }
+@media(max-width:600px){.art-code{font-size:10px}.art-note{right:2%;bottom:22px}.project-visual-top,.project-visual-bottom{font-size:9px}.mock-stats small{font-size:7px}.mock-float span{font-size:7px}}
+@media(max-width:900px){.stack-flow{transform:rotate(-5deg) scale(.78)}}
+

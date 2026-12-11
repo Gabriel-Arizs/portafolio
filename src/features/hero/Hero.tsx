@@ -36,7 +36,6 @@ export function Hero() {
             <div className="art-status"><span>● main</span><span>TypeScript · React</span></div>
           </div>
           <div className="art-note"><span>01 / 02</span><strong>Construir.<br/>Probar.<br/>Mejorar.</strong><span>↘</span></div>
-          <div className="art-caption">DISEÑO + LÓGICA <span>—</span> CARACAS, VENEZUELA</div>
         </div>
       </div>
       <div className="hero-bottom"><span>DESLIZA PARA EXPLORAR</span><ArrowDownRight size={18} aria-hidden/><span>WEB / MÓVIL / SOFTWARE</span></div>
