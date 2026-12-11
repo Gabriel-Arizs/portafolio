@@ -4,7 +4,7 @@ import { ProjectCard } from './ProjectCard';
 
 export function Projects() {
   return (
-    <section id="proyectos" className="projects-section">
+    <section id="proyectos" className="projects-section book-page" data-page>
       <div className="shell">
         <div className="section-heading">
           <p className="section-kicker"><span>01</span> / PROYECTOS SELECCIONADOS</p>
