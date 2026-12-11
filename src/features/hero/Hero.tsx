@@ -1,21 +1,46 @@
-import { ArrowDown, Github } from 'lucide-react';
-import { ExternalLink } from '../../shared/ui';
+import { ArrowDownRight, ArrowUpRight, Github } from 'lucide-react';
 import { profile } from '../../shared/profile';
-import { Terminal } from './Terminal';
 
 export function Hero() {
   return (
-    <section id="inicio" className="shell grid items-center gap-12 pb-16 pt-32 sm:pb-20 sm:pt-40 lg:grid-cols-[1.15fr_1fr] lg:gap-20">
-      <div>
-        <p className="mb-7 inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/5 px-3 py-1.5 font-mono text-[10px] text-accent"><span className="size-1.5 rounded-full bg-accent"/>Abierto a oportunidades junior</p>
-        <p className="mb-4 font-mono text-xs text-muted">Hola, soy {profile.name} <span className="text-accent">_</span></p>
-        <h1 className="text-[clamp(2.5rem,6vw,4rem)] leading-[1.1] font-semibold tracking-[-0.055em]">De la lógica<br/>a una experiencia<br/><span className="text-accent">que funciona.</span></h1>
-        <p className="mt-6 font-mono text-xs leading-6 text-ink">Full-Stack Developer Junior <span className="text-muted">| React, Node.js & Supabase</span></p>
-        <p className="mt-5 max-w-lg text-sm leading-7 text-muted">Construyo aplicaciones web y móviles con bases firmes, código limpio y curiosidad por cada detalle. Me gusta resolver problemas, entender las herramientas y trabajar desde la terminal con un proceso claro.</p>
-        <div className="mt-8 flex flex-wrap items-center gap-6"><a className="primary-button" href="#proyectos">Ver proyectos<ArrowDown size={16} aria-hidden/></a><ExternalLink href={profile.github} className="text-xs text-muted"><Github size={17} aria-hidden/>Mi GitHub</ExternalLink></div>
-        <p className="mt-9 font-mono text-[10px] text-muted"><span className="text-accent">//</span> Entender. Construir. Iterar.</p>
+    <section id="inicio" className="hero shell">
+      <div className="hero-index" aria-hidden="true"><span>GA / 26</span><span>PORTAFOLIO<br/>DE DESARROLLO</span></div>
+      <div className="hero-main">
+        <div className="hero-copy">
+          <div className="availability"><span className="availability-dot"/> DISPONIBLE PARA OPORTUNIDADES JUNIOR</div>
+          <p className="hero-intro">Hola, soy {profile.name}. Desarrollador de software.</p>
+          <h1>Ideas que<br/><em>se vuelven</em><br/><span>software.</span></h1>
+          <p className="hero-description">Creo experiencias web y móviles, desde la interfaz hasta la lógica que las hace funcionar. Trabajo con React, Node.js y datos; aprendo construyendo proyectos reales.</p>
+          <div className="hero-actions">
+            <a className="primary-button" href="#proyectos">Explorar proyectos <ArrowDownRight size={18} aria-hidden/></a>
+            <a className="hero-link" href={profile.github} target="_blank" rel="noopener noreferrer"><Github size={17} aria-hidden/> GitHub <ArrowUpRight size={15} aria-hidden/><span className="sr-only"> (abre en otra pestaña)</span></a>
+          </div>
+        </div>
+        <div className="hero-art" aria-label="Composición gráfica de código, interfaz y módulos">
+          <div className="art-orbit art-orbit-one"/><div className="art-orbit art-orbit-two"/>
+          <div className="art-cross art-cross-one">+</div><div className="art-cross art-cross-two">+</div>
+          <div className="art-window">
+            <div className="art-window-bar"><span><i/><i/><i/></span><b>workspace / gabriel</b><span>↗</span></div>
+            <div className="art-window-body">
+              <div className="art-gutter">01<br/>02<br/>03<br/>04<br/>05<br/>06<br/>07<br/>08</div>
+              <div className="art-code">
+                <div><span className="code-purple">const</span> <span className="code-blue">developer</span> = {'{'}</div>
+                <div className="indent"><span className="code-muted">name:</span> <span className="code-yellow">'Gabriel Ariza'</span>,</div>
+                <div className="indent"><span className="code-muted">focus:</span> <span className="code-yellow">'full-stack'</span>,</div>
+                <div className="indent"><span className="code-muted">tools:</span> [<span className="code-yellow">'React'</span>, <span className="code-yellow">'Node'</span>],</div>
+                <div className="indent"><span className="code-muted">method:</span> <span className="code-blue">buildAndLearn</span>()</div>
+                <div>{'}'}</div>
+                <div className="art-code-comment">// En constante evolución</div>
+                <div><span className="code-purple">export default</span> developer<span className="art-cursor">_</span></div>
+              </div>
+            </div>
+            <div className="art-status"><span>● main</span><span>TypeScript · React</span></div>
+          </div>
+          <div className="art-note"><span>01 / 02</span><strong>Construir.<br/>Probar.<br/>Mejorar.</strong><span>↘</span></div>
+          <div className="art-caption">DISEÑO + LÓGICA <span>—</span> CARACAS, VENEZUELA</div>
+        </div>
       </div>
-      <Terminal/>
+      <div className="hero-bottom"><span>DESLIZA PARA EXPLORAR</span><ArrowDownRight size={18} aria-hidden/><span>DISPONIBLE · REMOTO / HÍBRIDO</span></div>
     </section>
   );
 }
